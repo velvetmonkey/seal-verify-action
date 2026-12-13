@@ -118,6 +118,7 @@ jobs:
       - name: upload deterministic e2e verdict
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 3
           name: e2e-${{ matrix.os }}
           path: e2e-verdict.json
 
